@@ -2,9 +2,9 @@
 
 from pathlib import Path
 
-# The joke needs the bell to be rung and then un-rung. A passenger who
-# presses it, sits back down and says "not yet" gives the bus someone
-# already on board to obey instead of the person waving outside.
+# The bell must be rung and then un-rung in the same breath. That
+# gives the bus a passenger already on board to obey, instead of
+# the person waving for free out on the pavement.
 SETUP = (
     "I did see you waving, but a passenger had just pressed the bell, "
     "sat back down, and said 'not yet'"
